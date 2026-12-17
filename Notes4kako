@@ -1,0 +1,28 @@
+##### What does this dataset mean?
+- Each row represent a item. It gives a brief understanding about the information about a item order. When the item is ordered the package, the type of product, where its going to, package information, when it was ordered, when it got shipped, and when the package got delivered.
+
+##### What it means in the real world?
+- This gives a overall idea of what information/data is shown when someone orders a package. It contains this many information. As an example somebody ordering, the company knows when the package is going to be delivered, whom it is going to, the type of item is going towards to, how it is going to be shipped, and how long.
+
+##### When would the company know when...
+- The order is palced? There is a column named "order date (DateOrders)", it gives us the time/date of when the order is placed.
+- It knows when the order is in placed so before it ships.
+
+##### But the company doesnt know when the package is going to arrived?
+- They know what they bought and where its going, the shipping mode, and scheduled days
+- But dont know how many days shipping really takes and where it's late.
+
+
+# The goal for this project.
+This project predicts whether an order will be delivered late, at the moment the customer places it. Companies usually find out an order is late only after it's too late to fix, so the model uses only information known at purchase. With an early warning, the company could expedite the order or warn the customer before it ships, instead of letting them assume it will arrive on time.
+
+# Part 1: Finding leakage columns.
+Question: "What is a leakage column"
+- A leakage column, is when a column has information about the "future" that helps the model to predict. 
+- Example: I'm taking an exam, and I get the solutions to the exam, Im going to get a 100% on the exam, but I didnt learn anything. Thats we are trying to do.
+- So in the part we are finding columns we're not allowed to use.
+Looking in Figure A, lets select the columns that give us future info.
+- Remove: Delivery Status, Days for shipping (real), shipping date (DateOrders), and Order Status.
+
+
+
