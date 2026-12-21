@@ -54,3 +54,27 @@ order date (DateOrders)	:  Date on which the order is made
 - Create a month-to-month visualization of highest and lowest rate, and the gap between them
 - Figure 12:
 - Month doesn't seem to matter: the overall late rate only ranges from 55.2% to 59.3%, while shipping mode ranges from 40% to 100%.
+
+# Part 4: Creating a simple model
+- So in the EDA, we found out based on the shipping mode, it can nearly decide on its own if it is going to be shipped late or not, it will helps us to conclude and work the final model.
+
+- Step 1: Split the data
+- Find the data that splits 80% of orders from the newsest 20%.
+    - Why?
+    - Preventing overfitting, it helps us to see if the model is just memorizing instead of learning.
+    - So keeping 20 % of the data as a test set, and 80% for the taining set
+- Find the size and late rate of the train and test sets.
+
+- Step 2: Setting the bar
+    -  What is setting the bar?
+        - basically creating a rule/rules for the model to beat.
+    - "What are the rules"
+    - Rule 1 is always guess late
+        - The reasoning for always guessing late, is bascially giving us a basiline of testing on that data is telling us. No context
+    - Rule 2: Late if First or Second Class
+        - Since those are the worst shipping methods, it something the model should test on.
+# Results:
+- For "Always guess late" got 57% of test orders are late, so guessing "late" fpr everything is right that often. So Our bar is 57%.
+- Shipping Mode: It got 70%, First Class is late 100% of the time and second Class is 80%, so marking those late is almost always right. Of the order the rule flags as late, 89% really late.
+
+
