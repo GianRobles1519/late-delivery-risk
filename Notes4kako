@@ -43,11 +43,14 @@ order date (DateOrders)	:  Date on which the order is made
 - In the final figure we find interesting findings where it helps me to answer the question. 
 - So customers are paying for these shipping modes but are realistically gettings the cheaper versions.
 - We see First Class shipping modes are usually/always shipped in 2 days where it is realistically supposed to be shipped in 1 day
-- Second Class we see that it is supposed to be shipped in 2 days but is realistically in 4 days
-- Then Standard Class is the only that is being shipped on time.
+- Second Class we see that it is supposed to be shipped in 2 days but is realistically in a span of 2-6 days, so 20% arrive on time and 80% are late.
+- Then Standard Class is the only that is being shipped on time, but still on average it spreads over 2-6 days so still 40% late.
+- Same day about 50% of packages recieve late
 - The overall problem is honesty, customers apy for faster shipping and dont get what they paid for.
 
 
 # Part 3 of EDA:
 - Creating graphs, to visualize the issues that we are solving.
 - Create a month-to-month visualization of highest and lowest rate, and the gap between them
+- Figure 12:
+- Month doesn't seem to matter: the overall late rate only ranges from 55.2% to 59.3%, while shipping mode ranges from 40% to 100%.
