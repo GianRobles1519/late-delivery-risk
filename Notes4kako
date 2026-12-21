@@ -24,5 +24,30 @@ Question: "What is a leakage column"
 Looking in Figure A, lets select the columns that give us future info.
 - Remove: Delivery Status, Days for shipping (real), shipping date (DateOrders), and Order Status.
 
+# Part 2: Starting EDA
+- So from figure 2, there is CANCELED and FRAUD orders. We are not going to be using those rows for our prediction
+- Figure 3, 53% of the packages are late delivery risk
+- Figure 4: Finding which shipping mode is late most often
+    - Findings:
+        - First Class Always Late
+        - Second Class: 79% of packages are late
+        - Same Day: 48% of packages are late
+        - Standard Class: 40% of packages are late
+- Figure 5: Late Delivery Risk by Market and Region
+    - Findings:
+        - Max 60% and min 51% so not too wide.
+
+order date (DateOrders)	:  Date on which the order is made
+
+# Final Figure:
+- In the final figure we find interesting findings where it helps me to answer the question. 
+- So customers are paying for these shipping modes but are realistically gettings the cheaper versions.
+- We see First Class shipping modes are usually/always shipped in 2 days where it is realistically supposed to be shipped in 1 day
+- Second Class we see that it is supposed to be shipped in 2 days but is realistically in 4 days
+- Then Standard Class is the only that is being shipped on time.
+- The overall problem is honesty, customers apy for faster shipping and dont get what they paid for.
 
 
+# Part 3 of EDA:
+- Creating graphs, to visualize the issues that we are solving.
+- Create a month-to-month visualization of highest and lowest rate, and the gap between them
